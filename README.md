@@ -12,68 +12,85 @@
 
 ## Repository Overview
 
-This repository contains my laboratory exercises, quizzes, programming assignments, and practical activities for the ST211 Software Testing course.
+This repository contains my laboratory exercises, quizzes, programming assignments, and practical activities completed throughout this class.
 
-The main purpose of this repository is to demonstrate my understanding of software testing principles, automated testing techniques, test case design, and software quality assurance through practical Python programming exercises.
+The main purpose of this repository is to document my learning progress and demonstrate my understanding of software testing principles, automated testing techniques, test case design, and software quality assurance through practical Python programming exercises.
+
+Through these activities, I aim to improve my programming skills, understand different testing methodologies, and develop practical experience in identifying software defects and verifying program correctness.
 
 ## Repository Structure
 
 | Directory | Description |
 |---|---|
-| `Coverage_lab/` | Code coverage and test completeness exercises. |
+| `Coverage_lab/` | Code coverage analysis and test completeness exercises. |
 | `Fixture_lab/` | Test fixtures, test setup, and reusable testing resources. |
-| `Skeleton/` | Starter code and structured testing exercises. |
+| `Skeleton/` | Starter code and structured programming exercises. |
 | `assert_lab/` | Python assertions and expected result verification. |
-| `lab04-TeamGeist/` | Collaborative laboratory assignment for TeamGeist. |
+| `lab04-TeamGeist/` | Collaborative laboratory assignment with TeamGeist. |
 | `param-lab/` | Parameterized testing using multiple input values. |
 | `quiz-01/` | Quiz 01 programming and testing exercises. |
 | `testing_lab/` | Fundamental software testing exercises. |
+| `roman_numerals/` | Roman numeral conversion and automated testing exercises. |
 
 ## Laboratory Details
 
 ### 1. Coverage Lab
 
-This laboratory focuses on understanding code coverage and evaluating the effectiveness of automated test cases.
+This laboratory focuses on understanding code coverage and evaluating the effectiveness of automated test cases. It provides practical experience in identifying untested sections of code and improving test completeness.
 
 Topics include:
 
 - Statement and branch coverage.
-- Identifying untested code.
+- Identifying untested sections of source code.
 - Comparing weak and comprehensive test cases.
 - Testing different input conditions.
+- Measuring code coverage.
 - Improving test completeness.
-- Evaluating test coverage results.
+- Analyzing and interpreting coverage reports.
+- Understanding the relationship between code coverage and software quality.
 
 ### 2. Fixture Lab
 
-This laboratory explores the use of fixtures to prepare reusable testing environments and manage test dependencies.
+This laboratory explores the use of fixtures to prepare reusable testing environments and manage test dependencies efficiently.
 
 Topics include:
 
-- Creating pytest fixtures.
-- Using `conftest.py`.
+- Creating and using pytest fixtures.
+- Understanding the purpose of `conftest.py`.
 - Test setup and teardown.
 - Sharing resources between test functions.
 - Testing banking operations such as deposits and withdrawals.
+- Reducing duplicated test preparation code.
 - Improving test organization and maintainability.
+- Understanding test independence.
 
 ### 3. Skeleton
 
 This directory contains starter code and structured programming exercises used as a foundation for implementing software functionality and automated tests.
 
-The objective is to understand existing code structures, complete required implementations, and verify program behavior through testing.
+Topics include:
+
+- Understanding existing source code structures.
+- Completing required programming implementations.
+- Organizing Python modules and test files.
+- Developing functionality based on requirements.
+- Verifying program behavior through testing.
+- Practicing structured software development.
 
 ### 4. Assertion Lab
 
-This laboratory introduces assertions as a fundamental technique for verifying program correctness.
+This laboratory introduces assertions as a fundamental technique for verifying program correctness and identifying unexpected results.
 
 Topics include:
 
-- Python `assert` statements.
+- Understanding Python `assert` statements.
 - Comparing actual and expected results.
 - Validating program behavior.
 - Detecting incorrect outputs.
 - Understanding assertion failures.
+- Testing logical conditions.
+- Writing clear and meaningful assertions.
+- Improving debugging and problem-solving skills.
 
 ### 5. Lab 04 – TeamGeist
 
@@ -81,24 +98,46 @@ This directory contains collaborative laboratory work completed as part of TeamG
 
 The activity focuses on applying software testing concepts in a team environment, organizing shared code, and developing practical problem-solving skills through collaboration.
 
+Topics include:
+
+- Collaborative software development.
+- Team-based software testing.
+- Organizing and maintaining shared source code.
+- Using Git and GitHub for collaboration.
+- Reviewing and verifying program functionality.
+- Communicating with team members.
+- Managing individual responsibilities within a team.
+- Developing teamwork and problem-solving skills.
+
 ### 6. Parameterized Testing Lab
 
 This laboratory focuses on executing the same test logic with different input values and expected results.
 
 Topics include:
 
-- Parameterized test cases.
+- Understanding parameterized testing.
 - Using `pytest.mark.parametrize`.
 - Testing multiple input combinations.
 - Reducing duplicated test code.
 - Improving test efficiency and readability.
+- Testing valid and invalid inputs.
 - Evaluating normal and boundary conditions.
+- Developing reusable and maintainable test cases.
 
 ### 7. Quiz 01
 
-This directory contains programming and testing exercises associated with the first course quiz.
+This directory contains programming and testing exercises associated with the first quiz of the ST211 Software Testing class.
 
-The exercises provide practice in applying software testing concepts and verifying program correctness.
+The exercises provide an opportunity to apply the knowledge gained during class and demonstrate my understanding of fundamental software testing concepts.
+
+Topics include:
+
+- Applying software testing principles.
+- Understanding programming requirements.
+- Designing appropriate test cases.
+- Verifying expected program behavior.
+- Identifying incorrect results.
+- Practicing independent problem-solving.
 
 ### 8. Testing Lab
 
@@ -106,27 +145,48 @@ This laboratory introduces fundamental software testing techniques and automated
 
 Topics include:
 
-- Unit testing.
-- Test case design.
-- Expected and actual results.
+- Understanding unit testing fundamentals.
+- Designing and implementing test cases.
+- Comparing expected and actual results.
 - Positive and negative testing.
 - Identifying software defects.
-- Running automated tests.
+- Testing different input conditions.
+- Running automated tests using Pytest.
+- Understanding test execution results.
+- Improving software reliability.
+
+### 9. Roman Numerals Lab
+
+This laboratory focuses on applying software testing techniques to Roman numeral conversion. The objective is to verify the correctness and reliability of conversion logic through systematic test case design.
+
+Topics include:
+
+- Understanding Roman numeral conversion rules.
+- Working with numerical and Roman numeral representations.
+- Writing automated unit tests.
+- Verifying expected conversion results.
+- Testing different numerical values.
+- Evaluating normal and boundary conditions.
+- Handling invalid inputs.
+- Identifying and correcting logical errors.
+- Improving test completeness and software reliability.
 
 ## Technologies and Tools
 
-- **Python** – Main programming language.
-- **Pytest** – Automated testing framework.
-- **Coverage.py** – Code coverage measurement.
-- **Pytest-cov** – Coverage integration with pytest.
-- **Git** – Version control.
-- **GitHub** – Repository hosting and assignment management.
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language used for laboratory exercises. |
+| Pytest | Framework for writing and executing automated tests. |
+| Coverage.py | Measuring source code coverage. |
+| Pytest-cov | Integrating coverage measurement with Pytest. |
+| Git | Managing source code and version history. |
+| GitHub | Hosting laboratory exercises, quizzes, and assignments. |
 
 ## Installation and Setup
 
 ### Prerequisites
 
-Ensure that the following tools are installed:
+The following tools are required to run the Python laboratory exercises:
 
 - Python 3
 - pip
@@ -134,25 +194,29 @@ Ensure that the following tools are installed:
 
 ### Clone the Repository
 
+Clone this repository using the following command:
+
 ```bash
 git clone https://github.com/Ryuuuk3n/st211-quizzes-6705140033.git
 ```
 
-Navigate to the repository:
+Navigate to the repository directory:
 
 ```bash
 cd st211-quizzes-6705140033
 ```
 
-Install the testing dependencies:
+### Install Dependencies
+
+Install the required Python testing packages:
 
 ```bash
-pip install pytest pytest-cov coverage
+python -m pip install pytest pytest-cov coverage
 ```
 
 ## Running Tests
 
-Navigate to the required laboratory directory before executing its tests.
+Navigate to the corresponding laboratory directory before executing its test cases.
 
 For example:
 
@@ -160,73 +224,88 @@ For example:
 cd Coverage_lab
 ```
 
-Run the automated tests:
+### Run Automated Tests
 
 ```bash
 python -m pytest
 ```
 
-Run tests with detailed output:
+### Run Tests with Detailed Output
 
 ```bash
 python -m pytest -v
 ```
 
-Generate a coverage report:
+This command displays individual test names and their execution results.
+
+### Run a Specific Test File
+
+```bash
+python -m pytest test_access_complete.py -v
+```
+
+### Generate a Code Coverage Report
 
 ```bash
 python -m pytest --cov=. --cov-report=term-missing
 ```
 
-Generate an HTML coverage report:
+This command displays code coverage results and identifies lines that are not covered by the executed tests.
+
+### Generate an HTML Coverage Report
 
 ```bash
 python -m pytest --cov=. --cov-report=html
 ```
 
-The generated HTML coverage report can be viewed by opening `htmlcov/index.html` in a web browser.
+The generated HTML coverage report can be viewed by opening:
+
+```text
+htmlcov/index.html
+```
+
+### Run Roman Numeral Tests
+
+From the root directory of the repository:
+
+```bash
+cd roman_numerals
+python -m pytest -v
+```
+
+The available test commands may vary depending on the structure and requirements of each laboratory exercise.
 
 ## Software Testing Concepts
 
-Throughout these laboratory exercises, the following software testing concepts are explored:
+Throughout the laboratory exercises and quizzes, the following software testing concepts are explored:
 
 - Unit testing
 - Automated testing
 - Assertion-based testing
 - Test fixtures
 - Parameterized testing
-- Code coverage
+- Statement coverage
+- Branch coverage
+- Code coverage analysis
 - Boundary value analysis
 - Positive and negative testing
+- Input validation
 - Test case design
 - Software defect identification
+- Debugging and error handling
+- Test reusability
 - Test maintainability
 - Software quality assurance
-
-## Learning Objectives
-
-As a student taking this class, my main learning objectives are to:
-
-1. Develop a better understanding of fundamental software testing concepts and principles.
-2. Learn how to design, write, and execute automated test cases using Python and Pytest.
-3. Improve my ability to identify software defects, debug errors, and verify program correctness.
-4. Gain practical experience with assertions, test fixtures, and parameterized testing.
-5. Understand how to measure code coverage and improve the effectiveness of my test cases.
-6. Learn how to test software under different conditions, including valid inputs, invalid inputs, and boundary cases.
-7. Improve my programming, problem-solving, and analytical thinking skills through practical laboratory exercises.
-8. Develop my ability to use Git and GitHub for version control, assignment management, and team collaboration.
-9. Understand the importance of software quality, reliability, and maintainability in software development.
-10. Apply the knowledge and practical skills gained from this class to my future academic projects and professional career in software development.
-
+- Collaborative software development
 
 ## Author
 
 **Phyo Thant Kyaw**
 
-Student ID: 6705140033
-
-GitHub: [Ryuuuk3n](https://github.com/Ryuuuk3n)
+- **Student ID:** 6705140033
+- **Course:** ST211 – Software Testing
+- **GitHub:** [Ryuuuk3n](https://github.com/Ryuuuk3n)
 
 ---
 
-*ST211 – Software Testing | Laboratory and Quiz Repository*
+*ST211 – Software Testing | Academic Laboratory and Quiz Repository*
