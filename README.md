@@ -6,7 +6,6 @@
 |---|---|
 | Student Name | Phyo Thant Kyaw |
 | Student ID | 6705140033 |
-| Course | ST211 – Software Testing |
 | GitHub Username | Ryuuuk3n |
 | Repository | st211-quizzes-6705140033 |
 
