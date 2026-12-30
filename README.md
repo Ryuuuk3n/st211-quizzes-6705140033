@@ -205,20 +205,19 @@ Throughout these laboratory exercises, the following software testing concepts a
 
 ## Learning Objectives
 
-The main learning objectives of this repository are to:
+As a student taking this class, my main learning objectives are to:
 
-1. Understand fundamental software testing principles.
-2. Develop effective and reusable automated test cases.
-3. Identify defects and unexpected program behavior.
-4. Apply testing techniques to practical Python applications.
-5. Measure and improve code coverage.
-6. Understand the importance of software reliability and maintainability.
-7. Use Git and GitHub for version control and collaborative development.
-8. Develop practical software quality assurance skills.
+1. Develop a better understanding of fundamental software testing concepts and principles.
+2. Learn how to design, write, and execute automated test cases using Python and Pytest.
+3. Improve my ability to identify software defects, debug errors, and verify program correctness.
+4. Gain practical experience with assertions, test fixtures, and parameterized testing.
+5. Understand how to measure code coverage and improve the effectiveness of my test cases.
+6. Learn how to test software under different conditions, including valid inputs, invalid inputs, and boundary cases.
+7. Improve my programming, problem-solving, and analytical thinking skills through practical laboratory exercises.
+8. Develop my ability to use Git and GitHub for version control, assignment management, and team collaboration.
+9. Understand the importance of software quality, reliability, and maintainability in software development.
+10. Apply the knowledge and practical skills gained from this class to my future academic projects and professional career in software development.
 
-## Academic Purpose
-
-This repository is maintained for educational purposes as part of the ST211 course. It serves as a collection of laboratory exercises, quizzes, practical assignments, and learning activities related to software testing.
 
 ## Author
 
